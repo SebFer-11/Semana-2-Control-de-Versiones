@@ -121,3 +121,58 @@ h1 {
     border: 2px solid #3b82f6;
     box-shadow: 0 0 20px #3b82f6;
 }
+
+/* Header */
+header {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-top: 5px;
+}
+
+/* Sección About */
+.about {
+    max-width: 800px;
+    margin: 40px auto;
+    text-align: center;
+    padding: 20px;
+    color: #e2e8f0;
+}
+
+.about h2 {
+    margin-bottom: 15px;
+}
+
+.about p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+/* Título equipo */
+.title-equipo {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Info (reemplazo de <b>) */
+.info {
+    display: block;
+    margin: 5px auto 10px;
+    width: fit-content;
+    padding: 5px 12px;
+    font-size: 0.75rem;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #3b82f6, #06b6d4);
+    color: white;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    color: #94a3b8;
+}
